@@ -1,0 +1,2 @@
+84a407568cf90c7a6b1213f3bf3c7860bf9b402f6525e4ea326558b0b97d3461  pr-apks/AnantPlay-Android-v2.32.0.apk
+b4db07a1616eb5627690092a1a519c21a3e1ac209a576e45a5fff52458356ffd  pr-apks/AnantPlay-TV-v2.32.0.apk

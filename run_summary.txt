@@ -1,0 +1,5 @@
+PASS 28 / FAIL 4
+FAILED: seek_subtitle_visible
+FAILED: landscape_chip_present
+FAILED: quality_sheet_tap
+FAILED: chip_label_not_off

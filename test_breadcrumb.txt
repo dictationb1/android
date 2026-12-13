@@ -1,0 +1,6 @@
+08:03:29 SECTION S0 setup
+08:05:12 SECTION Pass A: piecewise
+08:24:19 SECTION Pass B: interactions
+08:26:26 SECTION S3: wrong file
+08:29:30 SECTION S4: music
+08:35:22 SECTION summary

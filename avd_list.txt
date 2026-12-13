@@ -1,0 +1,7 @@
+Available Android Virtual Devices:
+    Name: ci
+  Device: tv_720p (Google)
+    Path: /home/runner/.config/.android/avd/ci.avd
+  Target: Android TV
+          Based on: Android 16.0 ("Baklava") Tag/ABI: android-tv/x86_64
+  Sdcard: 512 MB

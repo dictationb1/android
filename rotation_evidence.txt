@@ -1,0 +1,1 @@
+orientation: after user_rotation=1 -> portrait; after user_rotation=0 -> landscape

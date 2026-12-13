@@ -1,0 +1,2 @@
+crw-rw---- 1 root kvm 10, 232 Dec 13 07:57 /dev/kvm
+crw-rw-rw- 1 root kvm 10, 232 Dec 13 07:57 /dev/kvm

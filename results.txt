@@ -1,0 +1,22 @@
+EMULATOR GATE RESULTS
+============================================================
+PASS   passA_logcat_present               fits=487 scans=8 applies=3
+PASS   passA_subtitle_samples             38 samples
+PASS   passA_all_cuts_corrected           latency_s=300s:69.8s, 600s:67.7s, 900s:45.6s
+PASS   passA_offset_error                 mean|err|=0.00s over1s=0/20 (0%) max=0.0s settled=26 transitions_excluded=6
+FAIL   passA_disappearing                 blanks=2 mismatches=4 settled=26
+FAIL   passA_track_matches_map            mismatches=4
+FAIL   passB_seek_refit                   applies_after_seek=0 ideal@660s=40
+PASS   S3_no_confirms                     confirms=0
+PASS   S3_no_applies                      applies=0
+PASS   S4_no_applies_during_music         total_applies=0 in_music=[]
+PASS   addon_query_logged                 GET /addon/subtitles/ seen in server.log
+PASS   screenshots_present                missing=[]
+PASS   rotation_changes_orientation       orientation: after user_rotation=1 -> portrait; after user_rotation=0 -> landscape
+FAIL   bash_seek_subtitle_visible         from run_tests.sh
+FAIL   bash_landscape_chip_present        from run_tests.sh
+FAIL   bash_quality_sheet_tap             from run_tests.sh
+FAIL   bash_chip_label_not_off            from run_tests.sh
+FAIL   run_tests_all_green                4 bash-level failures
+============================================================
+OVERALL: FAIL passA_disappearing,passA_track_matches_map,passB_seek_refit,bash_seek_subtitle_visible,bash_landscape_chip_present,bash_quality_sheet_tap,bash_chip_label_not_off,run_tests_all_green
